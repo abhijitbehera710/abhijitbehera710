@@ -40,6 +40,35 @@ B.Tech CSE Student | Aspiring Full Stack Developer | AI & Automation Enthusiast
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+# 💻 Competitive Programming
+
+<table align="center">
+<tr>
+
+<td align="center" width="50%">
+
+<h3>🟡 LeetCode</h3>
+
+<a href="https://leetcode.com/u/abhijitbehera710/">
+<img src="https://leetcard.jacoblin.cool/abhijitbehera710?theme=dark&font=Baloo&ext=heatmap" width="100%"/>
+</a>
+
+</td>
+
+<td align="center" width="50%">
+
+<h3>🔵 Codeforces</h3>
+
+<a href="https://codeforces.com/profile/abhijitbehera710">
+<img src="https://codeforces-readme-stats.vercel.app/api/card?username=abhijitbehera710&theme=github_dark" width="100%"/>
+</a>
+
+</td>
+
+</tr>
+</table>
+</table>
+
 ## 📈 Contribution Graph
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhijitbehera710&theme=github-dark)
