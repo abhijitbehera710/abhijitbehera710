@@ -71,7 +71,7 @@ B.Tech CSE Student | Aspiring Full Stack Developer | AI & Automation Enthusiast
 
 ## 📈 Contribution Graph
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhijitbehera710&theme=github-dark)
+![Activity Graph](https://abhijit-github-activity-graph.vercel.app/graph?username=abhijitbehera710&bg_color=0d1117&color=c9d1d9&title_color=58a6ff&line=58a6ff&point=79c0ff&area_color=1f6feb&area=true&border_color=30363d&hide_border=false&radius=8)
 
 ## 🏆 GitHub Trophies
 
