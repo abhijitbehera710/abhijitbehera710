@@ -71,11 +71,8 @@ B.Tech CSE Student | Aspiring Full Stack Developer | AI & Automation Enthusiast
 
 ## 📈 Contribution Graph
 
-![Activity Graph](https://abhijit-github-activity-graph.vercel.app/graph?username=abhijitbehera710&bg_color=0d1117&color=c9d1d9&title_color=58a6ff&line=58a6ff&point=79c0ff&area_color=1f6feb&area=true&border_color=30363d&hide_border=false&radius=8)
+![Activity Graph](https://abhijit-github-activity-graph.vercel.app/graph?username=abhijitbehera710&bg_color=0D1117&color=8B949E&title_color=A970FF&line=58A6FF&point=BC8CFF&area_color=6E40C9&area=true&border_color=30363D&hide_border=false&radius=10&custom_title=GitHub%20Contribution%20Graph)
 
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=abhijitbehera710&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 ### 🚀 Thanks for Visiting My Profile!
 
