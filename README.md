@@ -71,7 +71,7 @@ B.Tech CSE @ IGIT | Full-Stack MERN & TypeScript | Building AI & Web Tools | Ope
 
 ## 📈 Contribution Graph
 
-![Activity Graph](https://abhijit-github-activity-graph.vercel.app/graph?username=abhijitbehera710&bg_color=0D1117&color=8B949E&title_color=A970FF&line=58A6FF&point=BC8CFF&area_color=6E40C9&area=true&border_color=30363D&hide_border=false&radius=10&custom_title=GitHub%20Contribution%20Graph)
+![Activity Graph](https://gitshine.com/graph?username=abhijitbehera710&bg_color=0D1117&color=8B949E&title_color=A970FF&line=58A6FF&point=BC8CFF&area_color=6E40C9&area=true&border_color=30363D&hide_border=false&radius=10&custom_title=GitHub%20Contribution%20Graph)
 
 
 ### 🚀 Thanks for Visiting My Profile!
